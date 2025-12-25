@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Cinema Theater</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #0077b6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: #023e8a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background: #ffd166;
+    color: black;
+}
+
+/* ===== HERO ===== */
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(to right, #0077b6, #90e0ef);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #0077b6;
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    padding: 12px 25px;
+    background: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #03045e;
+    transform: scale(1.1);
+}
+
+/* ===== CARD LAYOUT ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== FORM ===== */
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #023e8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 Grand Cinema Theater</h1>
+    <p>Book Tickets | Pay Online | Enjoy Shows</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="About.html">About</a>
+    <a href="Book Ticket.html">Book Ticket</a>
+    <a href="Payment.html">Payment</a>
+    <a href="Timing.html">Show Timing</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="Contact.html">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Experience Movies Like Never Before</h1>
+    <p>Responsive Theater Website | Open Source Project</p>
+    <button class="btn">Book Now</button>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>Grand Cinema Theater provides best movie experience with Dolby Sound, Luxury Seats and Online Booking.</p>
+</section>
+
+<section id="book">
+    <h2>🎟 Book Tickets</h2>
+    <div class="cards">
+        <div class="card">Movie: Avengers <br><br><button class="btn">Book</button></div>
+        <div class="card">Movie: Jawan <br><br><button class="btn">Book</button></div>
+        <div class="card">Movie: Inception <br><br><button class="btn">Book</button></div>
+    </div>
+</section>
+
+<section id="pay">
+    <h2>💳 Payment Options</h2>
+    <p>UPI | Debit Card | Credit Card | Net Banking</p>
+    <button class="btn">Pay Now</button>
+</section>
+
+<section id="timing">
+    <h2>⏰ Show Timings</h2>
+    <div class="cards">
+        <div class="card">Morning – 10:00 AM</div>
+        <div class="card">Afternoon – 2:00 PM</div>
+        <div class="card">Evening – 6:00 PM</div>
+        <div class="card">Night – 9:30 PM</div>
+    </div>
+</section>
+
+<section id="feedback">
+    <h2>📝 Feedback</h2>
+    <input type="text" placeholder="Your Name">
+    <textarea rows="4" placeholder="Your Feedback"></textarea><br>
+    <button class="btn">Submit</button>
+</section>
+
+<section id="contact">
+    <h2>📞 Contact Us</h2>
+    <p>Email: grandcinema@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2025 Grand Cinema Theater | Open Source Project</p>
+</footer>
+
+</body>
+</html>
